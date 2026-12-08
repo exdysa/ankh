@@ -1,9 +1,11 @@
 # ankh
-> 蘋果煩俱接口快速動作，用於向運行中的scrcpy視窗添加類似MacOS通知中心的行為。
+> 蘋果煩俱接口快速動作，用於向運行中的scrcpy或iPhone Mirroring視窗添加類似MacOS通知中心的行為。
 > （https://github.com/Genymobile/scrcpy ）
 > 
 > AppleScript quick action for adding behavior like the MacOS notification center to a running [scrcpy](https://github.com/Genymobile/scrcpy
 ) window.
+>
+> It also slides the built-in **iPhone Mirroring** window: if no `scrcpy` process is running, the quick action looks for `iPhone Mirroring` and slides that window instead.
 >
 > (ANKH = ANC/Android通知中心/Android Nofitication Center)
 
